@@ -1,0 +1,15 @@
+name: Kity
+version: 1.0.0
+main: pl.kity.Kity
+api-version: '1.21'
+softdepend: [Rangi]
+commands:
+  kit:
+    description: Odbieranie kitów
+  zrob:
+    description: Tworzy kit
+    aliases: [zrób]
+    permission: kity.admin
+permissions:
+  kity.admin:
+    default: op
